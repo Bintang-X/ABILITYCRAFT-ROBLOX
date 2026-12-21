@@ -85,7 +85,7 @@ Automatically teleports to the player with the lowest HP in the arena.
 3. Execute:
 
 ```lua
-loadstring(game:HttpGet("https://github.com/Bintang-X/ABILITYCRAFT-R"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Bintang-X/ABILITYCRAFT-ROBLOX/main/sc.lua"))()
 ```
 
 4. Open the menu, go to the **Auto** tab, and switch on **Auto Mode (Master)**.
